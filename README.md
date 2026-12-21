@@ -1,0 +1,1 @@
+# ilk-adim-kurulum
